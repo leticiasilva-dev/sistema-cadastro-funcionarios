@@ -2,9 +2,9 @@
 
 ## 📋 Sobre o Projeto
 
-Este projeto foi desenvolvido em Python com o objetivo de praticar conceitos fundamentais de programação, simulando um sistema simples de gerenciamento de funcionários.
+Sistema desenvolvido em Python para gerenciamento de funcionários.
 
-O sistema permite cadastrar, consultar, buscar e excluir funcionários, além de armazenar os dados em um arquivo JSON para que as informações permaneçam salvas mesmo após o encerramento da aplicação.
+O projeto foi criado com o objetivo de praticar conceitos fundamentais de programação, como estruturas condicionais, laços de repetição, funções, manipulação de arquivos e persistência de dados utilizando JSON.
 
 ---
 
@@ -16,7 +16,9 @@ O sistema permite cadastrar, consultar, buscar e excluir funcionários, além de
 
 ✅ Buscar funcionários pelo nome
 
-✅ Excluir funcionários
+✅ Excluir funcionários pelo ID
+
+✅ Gerar IDs automáticos
 
 ✅ Salvar dados em arquivo JSON
 
@@ -26,22 +28,25 @@ O sistema permite cadastrar, consultar, buscar e excluir funcionários, além de
 
 ## 🛠️ Tecnologias Utilizadas
 
-* Python
-* JSON
-* Visual Studio Code
+- Python
+- JSON
+- Visual Studio Code
+- GitHub
 
 ---
 
 ## 📚 Conceitos Aplicados
 
-* Funções
-* Listas
-* Dicionários
-* Estruturas condicionais (`if`, `elif`, `else`)
-* Estruturas de repetição (`for`)
-* Manipulação de arquivos
-* Persistência de dados
-* Tratamento de exceções (`try/except`)
+- Variáveis
+- Funções
+- Listas
+- Dicionários
+- Estruturas condicionais (`if`, `elif`, `else`)
+- Estruturas de repetição (`for` e `while`)
+- Manipulação de arquivos
+- Persistência de dados
+- Tratamento de exceções
+- Organização de código
 
 ---
 
@@ -50,16 +55,16 @@ O sistema permite cadastrar, consultar, buscar e excluir funcionários, além de
 ### 1. Clone o repositório
 
 ```bash
-git clone URL_DO_SEU_REPOSITORIO
+git clone https://github.com/leticiasilva-dev/sistema-cadastro-funcionarios.git
 ```
 
 ### 2. Acesse a pasta do projeto
 
 ```bash
-cd cadastro_funcionarios
+cd sistema-cadastro-funcionarios
 ```
 
-### 3. Execute o sistema
+### 3. Execute o programa
 
 ```bash
 python main.py
@@ -70,7 +75,7 @@ python main.py
 ## 📂 Estrutura do Projeto
 
 ```text
-cadastro_funcionarios/
+sistema-cadastro-funcionarios/
 │
 ├── main.py
 ├── funcionarios.json
@@ -93,9 +98,9 @@ cadastro_funcionarios/
 
 ---
 
-## 🎯 Objetivo do Projeto
+## 🎯 Objetivo
 
-Este projeto foi desenvolvido para aprimorar habilidades em programação com Python e compor meu portfólio acadêmico e profissional na área de Tecnologia.
+Desenvolver um sistema simples para praticar lógica de programação e conceitos fundamentais da linguagem Python, além de iniciar a construção de um portfólio de projetos no GitHub.
 
 ---
 
@@ -103,4 +108,10 @@ Este projeto foi desenvolvido para aprimorar habilidades em programação com Py
 
 **Letícia Silva**
 
-Estudante de Ciência da Computação.
+🎓 Estudante de Ciência da Computação
+
+💼 Assistente de RH
+
+🐍 Estudando Python e Desenvolvimento de Software
+
+🚀 Construindo meu portfólio no GitHub
