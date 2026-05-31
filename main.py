@@ -1,4 +1,3 @@
-import os
 import json
 
 def salvar_funcionarios():
@@ -15,6 +14,12 @@ def carregar_funcionarios():
 
 funcionarios = carregar_funcionarios()
 
+def gerar_id():
+    if len(funcionarios) == 0:
+        return 1
+
+    return max(funcionario["id"] for funcionario in funcionarios) + 1
+
 while True:
     print("\n=== SISTEMA DE CADASTRO DE FUNCIONÁRIOS ===")
     print("1 - Cadastrar funcionário")
@@ -25,13 +30,14 @@ while True:
 
     opcao = input("\nEscolha uma opção: ")
     print(f"Você digitou: [{opcao}]")
-
+ 
     if opcao == "1":
         nome = input("Nome: ")
         cargo = input("Cargo: ")
         salario = float(input("Salário: "))
         
         funcionario = {
+            "id": gerar_id(),
             "nome": nome,
             "cargo": cargo,
             "salario": salario
@@ -53,6 +59,7 @@ while True:
             for funcionario in funcionarios:
                 
                 print(f"""
+    ID: {funcionario['id']}
     Nome: {funcionario['nome']}
     Cargo: {funcionario['cargo']}
     Salário: R$ {funcionario['salario']:.2f}
@@ -70,26 +77,27 @@ while True:
         if funcionario["nome"].lower() == nome_busca.lower():
 
             print(f"""
-     Nome: {funcionario['nome']}
-     Cargo: {funcionario['cargo']}
-     Salário: R$ {funcionario['salario']:.2f}
-     """)
+ID: {funcionario['id']}
+Nome: {funcionario['nome']}
+Cargo: {funcionario['cargo']}
+Salário: R$ {funcionario['salario']:.2f}
+""")
 
             encontrado = True
             break
 
-     if not encontrado:
+    if not encontrado:
         print("Funcionário não encontrado.")
 
     elif opcao == "4":
 
-     nome_excluir = input("Digite o nome do funcionário que deseja excluir: ")
+     id_excluir = int(input("Digite o ID do funcionário que deseja excluir: "))
 
      encontrado = False
 
      for funcionario in funcionarios:
 
-        if funcionario["nome"].lower() == nome_excluir.lower():
+        if funcionario["id"] == id_excluir:
 
             funcionarios.remove(funcionario)
             salvar_funcionarios()
@@ -99,7 +107,7 @@ while True:
             encontrado = True
             break
 
-     if not encontrado:
+    if not encontrado:
         print("Funcionário não encontrado.")
 
     elif opcao == "5":
